@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Recipe List App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>Recipe List App</h1>
+        <p>Add your favorite recipes and manage them in a clean, modern list.</p>
+      </header>
+
+      <section class="card">
+        <form id="recipe-form" class="recipe-form">
+          <label>
+            Recipe name
+            <input id="recipe-name" type="text" placeholder="e.g. Lemon Garlic Shrimp" required />
+          </label>
+
+          <label>
+            Description
+            <textarea id="recipe-description" placeholder="Write a short description..." required></textarea>
+          </label>
+
+          <button type="submit">Add recipe</button>
+        </form>
+
+        <div id="recipes-list" class="recipes"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
